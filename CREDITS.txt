@@ -1,0 +1,13 @@
+Cookie's body: assets/models/cookie.glb
+  Based on "Labrador Dog" by kenchoo
+    https://sketchfab.com/3d-models/labrador-dog-1f56cfbab07e4fe49b5d9e521c82073a
+  itself based on "Dog" by all of life
+    https://skfb.ly/oHLVz
+  Reduced version by resourcepack-ai
+    https://github.com/resourcepack-ai/3d-pets
+  All licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+  Changes made here: new skeleton and skin weights, reshaped into a puppy, new coat colour,
+  new eyes, tongue shapes, added fur data (tools/build_dog.py).
+  cookie.glb is likewise shared under CC BY 4.0.
+
+three.js (vendor/): MIT, https://threejs.org

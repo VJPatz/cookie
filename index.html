@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no, maximum-scale=1">
+<meta name="theme-color" content="#cfe6f5">
+<meta name="description" content="Cookie is a virtual dog who lives on your phone. Play fetch, teach him tricks and watch him learn.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cookie">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preload" href="assets/models/cookie.glb" as="fetch" crossorigin>
+<title>Cookie</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+
+<div id="hud">
+  <div>
+    <div id="top">
+      <div id="who" class="glass"><b id="nm">Cookie</b><small id="lvl">Lv 1 · new friend</small><div id="mood">😊 content</div></div>
+      <div id="needs" class="glass">
+        <div class="nd"><span>🍖</span><div class="bar"><i id="nFood"></i></div></div>
+        <div class="nd"><span>⚡</span><div class="bar"><i id="nEnergy"></i></div></div>
+        <div class="nd"><span>🎾</span><div class="bar"><i id="nFun"></i></div></div>
+        <div class="nd"><span>💛</span><div class="bar"><i id="nLove"></i></div></div>
+      </div>
+    </div>
+    <div style="display:flex;justify-content:center"><div id="status" class="glass">exploring the yard</div></div>
+  </div>
+  <div id="dock" class="glass">
+    <button class="act" id="bFeed"><span class="e">🍖</span><span class="t">Feed</span><i class="dot"></i></button>
+    <button class="act" id="bBall"><span class="e">🎾</span><span class="t">Fetch</span><i class="dot"></i></button>
+    <button class="act" id="bTricks"><span class="e">🦴</span><span class="t">Tricks</span></button>
+    <button class="act" id="bBed"><span class="e">🌙</span><span class="t">Bed</span><i class="dot"></i></button>
+    <button class="act" id="bHub"><span class="e">🏡</span><span class="t">Hub</span></button>
+  </div>
+</div>
+<button id="bPhoto" class="glass" aria-label="Take a photo">📷</button>
+<div id="flash"></div>
+<div id="hint" class="glass"></div>
+<div id="bubble"></div>
+<div id="toast" class="glass"></div>
+
+<div class="sheet" id="sTricks"><div class="panel"><div class="grab"></div>
+  <h2>Tricks</h2><p class="sub">Practice makes perfect: every attempt teaches him a little more.</p>
+  <div class="tricks" id="trickGrid"></div>
+</div></div>
+
+<div class="sheet" id="sHub"><div class="panel"><div class="grab"></div>
+  <h2 id="hubTitle">Cookie's hub</h2><p class="sub" id="hubSub"></p>
+  <div class="stats" id="stats"></div>
+  <div class="sec">Treasures <span id="trCount" style="float:right"></span></div>
+  <div class="treasures" id="treasures"></div>
+  <div class="sec">Journal</div>
+  <ul class="journal" id="journal"></ul>
+  <div class="sec">Settings</div>
+  <div class="row"><span>Name</span><span style="display:flex;gap:8px"><input type="text" id="inName" maxlength="14"><button class="btn p" id="saveName">Save</button></span></div>
+  <div class="row" id="rowInstall" hidden><span>Add to home screen</span><button class="btn p" id="bInstall">Install</button></div>
+  <div class="row"><span>Sound</span><div class="sw" id="swSound"><i></i></div></div>
+  <div class="row"><span>Graphics</span><select id="selQ"><option value="auto">Auto</option><option value="high">High</option><option value="low">Battery saver</option></select></div>
+  <div class="row"><span style="color:var(--bad)">Start over</span><button class="btn g" id="reset">Reset</button></div>
+  <p class="credit">Dog model based on “Labrador Dog” by kenchoo and “Dog” by all of life, CC BY 4.0. <a href="CREDITS.txt">Credits</a></p>
+</div></div>
+
+<div id="update" class="glass" hidden><span>New version ready</span><button class="btn p" id="bUpdate">Refresh</button></div>
+<div id="load"><div class="paw">🐾</div><div class="pb"><i id="lp"></i></div><small style="color:#8a6a48" id="lt">Waking up the pup…</small></div>
+<div id="intro"><div class="card">
+  <h1 id="iTitle">Meet Cookie</h1>
+  <p id="iText">He has his own moods, habits and memory. Look after him and he'll get to know you.</p>
+  <input type="text" id="iName" maxlength="14" placeholder="Name" value="Cookie">
+  <button class="btn p" id="iGo">Adopt 🐾</button>
+</div></div>
+<div id="err"></div>
+<script>
+(function(){var e=document.getElementById('err');function s(m){e.style.display='block';e.textContent+=m+'\n'}
+addEventListener('error',function(v){s('Error: '+v.message+' ('+(v.filename||'').split('/').pop()+':'+v.lineno+')')});
+addEventListener('unhandledrejection',function(v){s('Promise: '+(v.reason&&v.reason.message||v.reason))});})();
+</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

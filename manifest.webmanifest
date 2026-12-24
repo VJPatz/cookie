@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "Cookie",
+  "short_name": "Cookie",
+  "description": "A virtual dog with moods, memory and tricks he learns from you.",
+  "lang": "en",
+  "categories": ["games", "entertainment"],
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#f8e9d3",
+  "theme_color": "#cfe6f5",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "assets/screenshots/play.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "Playing in the garden" }
+  ],
+  "shortcuts": [
+    { "name": "Feed Cookie", "short_name": "Feed", "url": "./index.html?do=feed", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Play fetch", "short_name": "Fetch", "url": "./index.html?do=fetch", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Tricks", "url": "./index.html?do=tricks", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

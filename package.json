@@ -1,0 +1,13 @@
+{
+  "name": "cookie",
+  "version": "4.0.0",
+  "description": "Cookie, a virtual dog for the browser. Skinned model with layered fur, IK posing and utility-AI behaviour. Installable PWA, no build step.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "test": "node --test"
+  },
+  "keywords": ["threejs", "webgl", "virtual-pet", "fur-shader", "pwa"],
+  "license": "MIT"
+}
